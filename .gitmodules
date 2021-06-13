@@ -1,0 +1,6 @@
+[submodule "third_party/WinToast"]
+	path = third_party/WinToast
+	url = https://github.com/mohabouje/WinToast
+[submodule "third_party/spdlog"]
+	path = third_party/spdlog
+	url = https://github.com/gabime/spdlog

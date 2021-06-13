@@ -1,0 +1,3 @@
+#include "resource.hh"
+
+ICO1 ICON DISCARDABLE "../assets/thermometer_tray_32.ico"
